@@ -80,7 +80,7 @@ Jack possède **1 avancée** en **Athlétisme (FOR)**, notée *Athlétisme (1)* 
 Avec un score de Force de **33** :
 
 ```text
-Athlétisme = 33 + 5 = 38
+Athlétisme = 33 + 5 = 38```
 
 ## Spécialisations
 
