@@ -78,15 +78,13 @@ Une **avancée** correspond à une augmentation dans une compétence.
 Jack possède **1 avancée** en **Athlétisme (FOR)**, notée *Athlétisme (1)* sur sa fiche.
 
 Avec un score de Force de **33** :
-
-```text
 Athlétisme = 33 + 5 = 38
 
 ---
 
 ## Spécialisations
 
-Chaque compétence dispose de spécialités qu'un joueur peut développer.
+Chaque compétence dispose de spécialités définis.
 Les spécialités donnent un bonus de +5 à la compétence associée et un personnage peut avoir jusqu'à **4 avancées dans ses spécialisations**.
 Dans le calcul de la compétence les avancées de compétence comptent également.
 
@@ -94,6 +92,4 @@ Dans le calcul de la compétence les avancées de compétence comptent égalemen
 ### Exemple
 
 Jack à Athlétisme (2) et également la spécialisation associée escalade (1). Jack à 33 en force. Lors d'un jet d'escalade Jack à techniquement un score de 33+10+5=48
-
-```text
 Athlétisme = 33 + 10 + 5 = 38
