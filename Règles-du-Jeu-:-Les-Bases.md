@@ -92,4 +92,3 @@ Dans le calcul de la compétence les avancées de compétence comptent égalemen
 ### Exemple
 
 Jack à Athlétisme (2) et également la spécialisation associée escalade (1). Jack à 33 en force. Lors d'un jet d'escalade Jack à techniquement un score de 33+10+5=48
-Athlétisme = 33 + 10 + 5 = 38
