@@ -1603,3 +1603,201 @@ Vous pouvez effectuer **deux Actions** durant votre tour lors d'un **Round de Su
 
 ---
 
+## SURE-FOOTED (Pied Sûr)
+
+**Prérequis :**
+
+- 1 Progression en **Athlétisme**
+- 1 Progression en **Robustesse**
+- 1 Progression en **Réflexes**
+
+Vous restez solidement campé sur vos appuis.
+
+Si vous disposez d'au moins **1 point de Supériorité**, vous gagnez l'état :
+
+**Rapide**
+
+### Bénéfices supplémentaires
+
+- Vous bénéficiez d'un **Avantage** aux tests visant à résister à l'état **À Terre**.
+- Vous bénéficiez d'un **Avantage** aux tests visant à mettre fin à l'état **À Terre**.
+- Vous pouvez vous relever gratuitement une fois par tour si vous n'êtes pas **Entravé**.
+- Vous bénéficiez d'un **Avantage** aux tests visant à résister à tout déplacement forcé.
+
+---
+
+## TACTICAL MOVEMENT (Déplacement Tactique)
+
+**Prérequis :**
+
+- 1 Progression en **Athlétisme**
+- 1 Progression en **Discipline**
+
+Vous vous déplacez avec méthode afin d'atteindre rapidement une position sûre.
+
+Vous pouvez utiliser :
+
+**Se Mettre à Couvert**
+
+en tant qu'**Action Libre**.
+
+---
+
+## TENACIOUS (Tenace)
+
+Il est difficile de vous maintenir au sol.
+
+Chaque fois que vous subissez l'état :
+
+**Étourdi**
+
+vous pouvez immédiatement effectuer un test :
+
+**Robustesse (Endurance) Exigeant (+0)**
+
+En cas de réussite, l'état prend immédiatement fin.
+
+---
+
+## TWO-HANDED CLEAVE (Fauchage à Deux Mains)
+
+**Prérequis :**
+
+- 2 Progressions en **Mêlée (Deux Mains)**
+
+Vous vous êtes entraîné à réaliser de larges balayages avec des armes massives capables de frapper plusieurs ennemis en un seul mouvement.
+
+Lorsque vous maniez une arme possédant le trait :
+
+**Two-handed**
+
+celle-ci gagne également :
+
+**Spread**
+
+Les attaques réalisées avec cette arme ne peuvent jamais vous toucher.
+
+Ce talent peut être acquis plusieurs fois.
+
+### Two-handed Brutalist (Brutaliste à Deux Mains)
+
+Les armes possédant le trait **Two-handed** gagnent également :
+
+**Rend (+1)**
+
+### Two-handed Sweep (Balayage à Deux Mains)
+
+Lorsque vous touchez un adversaire à la jambe avec une arme possédant le trait **Two-handed**, vous pouvez choisir de diviser les dégâts par deux.
+
+Si vous le faites, la cible doit réussir un test :
+
+**Réflexes (Équilibre) Difficile (-20)**
+
+ou tomber :
+
+**À Terre**
+
+---
+
+## UNFLINCHING PRESENCE (Présence Inébranlable)
+
+**Prérequis :**
+
+- 3 Progressions en **Présence (Commandement)**
+
+Votre présence stoïque inspire vos alliés même dans les situations les plus désespérées.
+
+Chaque fois que vous devriez perdre de la **Supériorité**, vous pouvez effectuer un test :
+
+**Présence (Commandement) Difficile (-20)**
+
+En cas de réussite :
+
+- vous ne perdez pas ce point de Supériorité.
+
+---
+
+## UNREMARKABLE (Sans Histoire)
+
+**Prérequis :**
+
+- Aucune progression en **Présence**
+- Aucune progression dans une spécialisation de Présence
+
+Peu de gens prêtent attention à vous.
+
+Vous paraissez insignifiant, banal et anonyme.
+
+Lorsque vous êtes correctement habillé, vous pouvez vous fondre naturellement dans un environnement impérial sans effectuer de test.
+
+Par exemple :
+
+- vous mêler à une foule ;
+- nettoyer une statue dans une cathédrale ;
+- attendre dans un événement mondain ;
+- travailler comme simple serviteur ou ouvrier.
+
+Les personnages importants tendent naturellement à vous ignorer, sauf si l'attention est explicitement attirée sur vous.
+
+### Inconvénients
+
+- **Désavantage** aux tests de **Présence** contre les individus de haut statut.
+- **Désavantage** aux tests de **Rapport** contre les individus de haut statut.
+
+### Bénéfice supplémentaire
+
+Le groupe ne perd pas de **Supériorité** lorsque :
+
+- vous subissez une Blessure Critique ;
+- vous mourez.
+
+---
+
+## VOID LEGS (Jambes du Vide)
+
+Vous êtes un voyageur spatial expérimenté.
+
+Vous ne subissez aucun **Désavantage** lié :
+
+- aux secousses d'un vaisseau ;
+- à l'apesanteur ;
+- aux conditions habituelles de la vie spatiale.
+
+Ce talent peut être acquis plusieurs fois.
+
+### Attitude Control (Contrôle d'Attitude)
+
+Vous maîtrisez parfaitement vos déplacements en gravité nulle.
+
+Vous êtes considéré comme :
+
+**Rapide**
+
+lorsque vous évoluez en apesanteur.
+
+### Void Brawler (Bagarreur du Vide)
+
+Vous êtes habitué aux combats en gravité zéro.
+
+Vous bénéficiez d'un **Avantage** à toutes vos attaques de **Mêlée** contre des personnages ne possédant pas le talent **Jambes du Vide**.
+
+---
+
+## WELL-PREPARED (Bien Préparé)
+
+Vous avez l'habitude d'anticiper les besoins matériels d'une mission.
+
+Une fois par mission, vous pouvez déclarer posséder un équipement dont vous avez soudainement besoin.
+
+Cet équipement doit :
+
+- avoir un **Encombrement de 0** ;
+- pouvoir raisonnablement avoir été acheté avant la mission.
+
+### Exemples
+
+- photo-viseurs nécessaires à l'exploration d'une crypte ;
+- outil combiné permettant de réparer un cogitateur ;
+- équipement spécialisé cohérent avec la situation.
+
+Le MJ reste libre de refuser un objet jugé déraisonnable ou impossible à avoir transporté jusque-là.
