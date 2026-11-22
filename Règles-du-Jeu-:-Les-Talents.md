@@ -1,198 +1,156 @@
 # Les talents
 
-## SHOCK ASSAULT (Assaut Foudroyant)
+## ACUTE SENSE (Sens Aiguisé)
 
-**Prérequis :** Agilité 45, 3 Progressions en **Discrétion**
+L’un de vos cinq sens principaux est exceptionnellement développé, ce qui vous permet de remarquer des détails qui échappent aux autres.
 
-Ceux qui frappent les premiers frappent le plus fort.
+Vous pouvez effectuer des tests de **Perception** pour détecter des détails normalement imperceptibles liés à ce sens, selon l’appréciation du MJ.
 
-Vous pouvez effectuer **deux Actions** durant votre tour lors d'un **Round de Surprise**.
+Cela peut inclure :
 
----
-
-## SKULKER (Filature Discrète)
-
-**Prérequis :** 1 Progression en **Navigation** et en **Discrétion**
-
-Vous avez un talent particulier pour suivre les gens sans être remarqué.
-
-Lorsque vous tentez de suivre une personne ou un groupe grâce à **Navigation (Pistage)**, vous n'avez pas besoin d'effectuer de tests de **Discrétion** pour rester caché à leur attention.
-
-Cet avantage cesse dès que l'attention est attirée sur vous d'une manière particulièrement évidente ou maladroite.
+- voir un servo-crâne à une distance incroyable ;
+- détecter la présence d’un poison inodore ;
+- entendre la respiration d’un ganger dissimulé dans la pièce voisine ;
+- lire un texte imprimé par le toucher ;
+- reconnaître à son goût que deux rations proviennent de fabricants différents.
 
 ---
 
-## SLIPPERY (Insaisissable)
+## ADRENALINE ACCELERATION (Accélération d’Adrénaline)
 
-**Prérequis :** 2 Progressions en **Réflexes**
+Vous êtes capable d’exploits impressionnants lorsque votre vie est en danger.
 
-Il est difficile de vous maintenir au contact.
+Lorsque vous subissez une **Blessure Critique** :
 
-Lorsque vous quittez un engagement au corps à corps et qu'un adversaire effectue une attaque d'opportunité contre vous, il subit un **Désavantage** sur cette attaque.
-
-Si vous achetez ce talent une seconde fois, vous pouvez **Se Désengager** en tant qu'**Action Libre**.
-
----
-
-## SUPERIOR COMMANDER (Commandant Supérieur)
-
-**Prérequis :** 4 Progressions en **Présence (Commandement)**
-
-Vous savez exploiter une position dominante grâce à des ordres précis et efficaces.
-
-Vous pouvez utiliser votre **Action** pour donner des ordres à vos alliés.
-
-Choisissez un nombre d'alliés égal à votre valeur actuelle de **Supériorité**. Chacun de ces alliés peut immédiatement se déplacer ou accomplir une Action, autre qu'utiliser ce talent.
-
-Aucun personnage ne peut bénéficier de cet effet plus d'une fois par round.
+- votre valeur de **Vitesse** augmente de 1 jusqu’à la fin de la rencontre ;
+- vous bénéficiez d’un **Avantage** aux tests d’**Athlétisme** effectués lors d’une **Poursuite** ou d’une **Fuite**.
 
 ---
 
-## SUPPRESSING FIRE (Tir de Suppression)
+## AGILE ATTACKS (Attaques Agiles)
 
-**Prérequis :** 2 Progressions en **Tir**
+**Prérequis :**
 
-Vous avez appris à déchaîner un déluge de tirs afin de clouer vos ennemis sur place.
+- Agilité 45
+- 2 Progressions en **Mêlée**
 
-Lorsque vous utilisez **Rapid Fire**, vous pouvez choisir de n'infliger aucun dégât et tenter à la place de supprimer vos ennemis.
+Votre rapidité et votre précision rendent vos attaques plus dangereuses que de simples coups puissants.
 
-Votre cible et toute créature située à portée immédiate doivent réussir un test opposé de **Discipline (Peur)** contre votre test de **Tir**.
-
-En cas de victoire, les cibles affectées reçoivent l'état **Entravé** jusqu'au début de votre prochain tour.
-
----
-
-## SURE-FOOTED (Pied Sûr)
-
-**Prérequis :** 1 Progression en **Athlétisme**, **Robustesse** et **Réflexes**
-
-Vous restez solidement campé sur vos appuis.
-
-Si vous disposez d'au moins **1 point de Supériorité**, vous devenez **Rapide**.
-
-De plus :
-
-- Vous bénéficiez d'un **Avantage** aux tests visant à résister à l'état **À Terre** ou à y mettre fin.
-- Vous pouvez vous relever gratuitement une fois par tour si vous n'êtes pas **Entravé**.
-- Vous bénéficiez d'un **Avantage** aux tests visant à résister aux tentatives de déplacement forcé.
+Vous pouvez utiliser votre **Bonus d’Agilité** à la place de votre **Bonus de Force** lors du calcul des dégâts d’armes de mêlée possédant le trait **Subtle**.
 
 ---
 
-## TACTICAL MOVEMENT (Déplacement Tactique)
+## AIR OF AUTHORITY (Aura d’Autorité)
 
-**Prérequis :** 1 Progression en **Athlétisme** et en **Discipline**
+**Prérequis :**
 
-Vous vous déplacez avec méthode afin d'atteindre rapidement une position sûre.
+- 2 Progressions en **Présence**
 
-Vous pouvez utiliser l'action **Se Mettre à Couvert** comme une **Action Libre**.
+Vous dégagez une assurance et une autorité naturelles et votre simple présence influence ceux qui vous entourent.
 
----
+La première fois que vous rencontrez un groupe, vous pouvez effectuer un test de **Rapport** de difficulté **Exigeante (+0)**.
 
-## TENACIOUS (Tenace)
-
-Il est difficile de vous garder à terre.
-
-Chaque fois que vous subissez l'état **Étourdi**, vous pouvez immédiatement effectuer un test de **Robustesse (Endurance) Exigeant (+0)** pour mettre fin à cet état.
+En cas de réussite, vous gagnez **1 point d’Influence** auprès de ce groupe jusqu’à la fin de la mission.
 
 ---
 
-## TWO-HANDED CLEAVE (Fauchage à Deux Mains)
+## AMBIDEXTROUS (Ambidextre)
 
-**Prérequis :** 2 Progressions en **Mêlée (Deux Mains)**
+Vous utilisez vos deux mains avec une égale habileté et ne subissez aucune pénalité lorsque vous effectuez une action avec votre main non dominante.
 
-Vous vous êtes entraîné à effectuer de larges balayages avec des armes massives, capable d'abattre plusieurs ennemis d'un même mouvement.
+Par conséquent, vous pouvez manier simultanément :
 
-Lorsque vous maniez une arme possédant le trait **Two-handed**, celle-ci gagne également le trait **Spread**.
+- une arme de mêlée à une main ;
+- un pistolet ;
 
-Les attaques effectuées avec cette arme ne peuvent jamais vous toucher.
-
-Ce talent peut être acquis plusieurs fois.
-
-Lors de la seconde et de la troisième acquisition, choisissez l'une des options suivantes :
-
-### Two-handed Brutalist (Brutaliste à Deux Mains)
-
-Les armes possédant le trait **Two-handed** gagnent également le trait **Rend (+1)**.
-
-### Two-handed Sweep (Balayage à Deux Mains)
-
-Lorsque vous touchez un adversaire à la jambe avec une arme possédant le trait **Two-handed**, vous pouvez choisir de diviser les dégâts par deux.
-
-Si vous le faites, la cible doit réussir un test de **Réflexes (Équilibre) Difficile (-20)** ou tomber **À Terre**.
+sans subir de pénalité aux attaques effectuées avec l’une ou l’autre.
 
 ---
 
-## UNFLINCHING PRESENCE (Présence Inébranlable)
+## APPLIED ANATOMY (Anatomie Appliquée)
 
-**Prérequis :** 3 Progressions en **Présence (Commandement)**
+**Prérequis :**
 
-Votre présence stoïque inspire ceux qui vous entourent, même face à une situation désespérée.
+- 2 Progressions en **Medicae**
 
-Chaque fois que vous devriez perdre de la **Supériorité**, vous pouvez effectuer un test de **Présence (Commandement) Difficile (-20)**.
+Votre connaissance de la physiologie vous donne une excellente compréhension des blessures et de leurs causes.
 
-En cas de réussite, vous ne perdez pas cette Supériorité.
+Même si cela vous aide généralement à les soigner, cela vous permet également de savoir comment les infliger.
 
----
-
-## UNREMARKABLE (Sans Histoire)
-
-**Prérequis :** Aucune progression en **Présence** ou dans l'une de ses spécialisations, sauf si ce talent a été obtenu via la table des Talents Aléatoires.
-
-Peu de gens prêtent attention à vous.
-
-Vous semblez insignifiant, anonyme, un visage parmi les foules innombrables de l'Imperium.
-
-Lorsque vous êtes correctement habillé, vous pouvez vous fondre dans un environnement impérial sans effectuer de test, par exemple :
-
-- vous mêler à une foule ;
-- nettoyer une statue dans une cathédrale ;
-- attendre lors d'un événement mondain.
-
-Les personnages influents auront tendance à vous ignorer sauf si l'attention est spécifiquement attirée sur vous.
-
-Cependant, cette discrétion sociale vous impose un **Désavantage** aux tests de **Présence** et de **Rapport** contre les personnes de haut statut.
-
-De plus, le groupe ne perd pas de **Supériorité** lorsque vous subissez une Blessure Critique ou lorsque vous mourez.
+Lorsque vous infligez un **Coup Critique** ou une **Blessure Critique**, vous pouvez augmenter sa gravité d’un montant égal à votre nombre de progressions dans la compétence **Medicae**.
 
 ---
 
-## VOID LEGS (Jambes du Vide)
+## ARTISTIC (Artistique)
 
-Vous êtes un voyageur du Vide expérimenté et avez développé une résistance naturelle aux désagréments des vaisseaux spatiaux.
+Vous possédez un talent naturel pour les arts.
 
-Vous ne subissez aucun **Désavantage** lié aux effets environnementaux propres au vide, comme les secousses d'un vaisseau ou l'apesanteur.
+Ce talent peut être pris plusieurs fois ; à chaque acquisition, choisissez l’une des options suivantes.
 
-Ce talent peut être acquis plusieurs fois.
+### Literature (Littérature)
 
-Après la première acquisition, choisissez :
+Vous obtenez **+2 SL** à tout test lié à la lecture ou à l’écriture, comme :
 
-### Attitude Control (Contrôle d'Attitude)
+- cataloguer une affaire ;
+- rédiger un mémoire argumenté ;
+- reconnaître qu’une saga impériale cache un message codé.
 
-Vous maîtrisez parfaitement vos déplacements en apesanteur et êtes capable de vous propulser rapidement d'une surface à une autre.
+### Painting (Peinture)
 
-Vous êtes considéré comme **Rapide** lorsque vous évoluez en environnement à gravité nulle.
+Vous obtenez **+2 SL** à tout test lié à la peinture ou au dessin, comme :
 
-### Void Brawler (Bagarreur du Vide)
+- réaliser le croquis d’une personne recherchée ;
+- identifier l’auteur d’une fresque impériale ;
+- déterminer qu’une œuvre est une contrefaçon.
 
-Vous êtes habitué aux combats dans le vide.
+### Music (Musique)
 
-Vous bénéficiez d'un **Avantage** à vos attaques de **Mêlée** en environnement à gravité nulle contre les personnages ne possédant pas le talent **Jambes du Vide**.
+Vous obtenez **+2 SL** à tout test lié au chant ou à l’exécution musicale, comme :
+
+- diriger un chœur religieux ;
+- déterminer de quelle planète provient une personne grâce aux mélodies qu’elle fredonne.
+
+### Theatre (Théâtre)
+
+Vous obtenez **+2 SL** à tout test lié au jeu d’acteur ou à la représentation scénique, comme :
+
+- interpréter dramatiquement un personnage ;
+- déterminer si quelqu’un porte un uniforme qui n’a pas été fabriqué pour lui.
 
 ---
 
-## WELL-PREPARED (Bien Préparé)
+## ATTENTIVE ASSISTANT (Assistant Attentif)
 
-Vous avez l'habitude d'anticiper les besoins matériels d'une mission.
+Vous êtes un assistant consciencieux, apportant une aide efficace même lorsque la tâche sort normalement de votre domaine de compétence.
 
-Une fois par mission, vous pouvez déclarer posséder dans votre sac, vos poches ou vos sacoches un équipement dont vous avez soudainement besoin.
+Vous pouvez utiliser l’action **Aider** pour assister quelqu’un même si vous ne possédez aucune progression dans la compétence testée.
 
-Cet équipement doit :
+De plus, si vous possédez au moins une progression dans cette compétence, la personne aidée gagne **+1 SL** au test.
 
-- avoir un **Encombrement de 0** ;
-- pouvoir raisonnablement avoir été acheté auparavant.
+---
 
-Il peut s'agir :
+## BLANK (Paria)
 
-- de photo-viseurs nécessaires à l'exploration d'une crypte ;
-- d'un outil combiné destiné à réparer un cogitateur endommagé ;
-- de tout autre équipement approprié.
+**Prérequis :**
+
+- Peut uniquement être acquis lors de la création du personnage.
+- Vous ne pouvez jamais être à la fois un **Psyker** et un **Blank**.
+
+Vous êtes un **Paria Psychique**, l’un des rares êtres sans âme.
+
+Les individus comme vous portent le **Gène Paria**, qui nie toute connexion psychique avec le Warp.
+
+Sans ce lien, vous n’avez aucune présence dans l’Immatérium, ce qui fait de vous une véritable abomination pour les psykers et les démons proches.
+
+Les humains ordinaires trouvent votre présence troublante et peuvent souffrir de maux de tête ou de nausées après une exposition prolongée.
+
+### Effets
+
+- Vous réussissez automatiquement tout test opposé visant à résister à un pouvoir psychique. Le résultat est toujours une réussite avec **+1 SL**.
+- Vous ne pouvez pas être détecté uniquement par la **Psyniscience**.
+- Vous êtes immunisé contre la **Possession Démoniaque**.
+- Vous ne gagnez jamais de **Points de Corruption**.
+- Vous effectuez les tests de **Relation (Fellowship)** contre toute créature liée au Warp avec un **Désavantage**.
+- Les tests visant à **Manifester un pouvoir psychique** qui ciblent votre Zone ou une cible proche de vous subissent un **Désavantage**.
+- Les démons considèrent votre Zone comme un **Danger Mineur**.
+- Les individus liés à un esprit-ruche psychique doivent réussir un test de **Discipline Exigeant (+0)** ou devenir **Étourdi (Mineur)**.
