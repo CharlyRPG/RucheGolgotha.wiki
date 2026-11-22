@@ -470,3 +470,184 @@ Choisissez un environnement :
 - recherche de nourriture.
 
 Dans l’environnement choisi, vous pouvez nourrir un nombre de personnes égal à votre **Bonus de Perception**.
+
+---
+## DEVOTED SERVANT (Serviteur Dévoué)
+
+Vous êtes particulièrement talentueux dans une forme de travail honnête et utile.
+
+Choisissez l'une des options du **Tableau du Serviteur Dévoué**.
+
+Vous bénéficiez d'un **Avantage** aux tests liés à votre domaine d'expertise.
+
+### Agronomist (Agronome)
+
+Vous êtes doué pour l'agriculture, la pêche, l'élevage de grox ou toute autre méthode de production alimentaire industrialisée.
+
+**Tests concernés :** Production alimentaire, traçabilité des denrées, identification de l'origine d'un aliment.
+
+### Custodian (Concierge / Intendant)
+
+Vous êtes un expert de l'entretien, du nettoyage et de l'assainissement.
+
+**Tests concernés :** Nettoyage, entretien des lieux, détermination de la manière dont une scène a été nettoyée afin de supprimer des preuves.
+
+### Entertainer (Artiste)
+
+Vous êtes un artiste accompli, entraîné dans une discipline de spectacle de votre choix.
+
+**Tests concernés :** Divertissement, représentation publique, reconnaissance du style ou de la formation d'un autre artiste.
+
+### Hunter (Chasseur)
+
+Vous êtes un chasseur expérimenté habitué à survivre dans des environnements hostiles.
+
+Choisissez un environnement : **Forêt**, **Terres Désolées** ou **Souterrains**.
+
+**Tests concernés :** Piégeage, identification des animaux et recherche de nourriture.
+
+Dans votre environnement choisi, vous pouvez nourrir un nombre de personnes égal à votre **Bonus de Perception**.
+
+### Modiste (Modiste)
+
+Vous êtes spécialisé dans la fabrication des vêtements, robes et uniformes impériaux.
+
+**Tests concernés :** Création de vêtements, identification d'un uniforme sur mesure ou d'un vêtement modifié.
+
+### Manufactorist (Ouvrier de Manufactorum)
+
+Vous maîtrisez les chaînes de production et les procédés industriels.
+
+**Tests concernés :** Fonctionnement d'un manufactorum, équipes de travail, relevés de production et organisation industrielle.
+
+### Mason (Maçon / Architecte)
+
+Vous êtes un constructeur et architecte accompli des traditions impériales.
+
+**Tests concernés :** Plans de bâtiments, recherche de pièces secrètes, évaluation de la stabilité d'une structure.
+
+### Scullion (Marmiton)
+
+Vous savez préparer des aliments souvent peu appétissants et les rendre consommables.
+
+**Tests concernés :** Préparation des repas, cuisine de campagne, détection de poison dans la nourriture.
+
+---
+
+## DIRECTED STRIKES (Frappes Précises)
+
+**Prérequis :** 3 Progressions en **Mêlée**
+
+Vous dirigez soigneusement vos coups pour atteindre les endroits les plus vulnérables.
+
+Vous ne subissez aucun **Désavantage** lorsque vous utilisez l'action **Cibler une Localisation** avec une arme de mêlée.
+
+---
+
+## DIRTY FIGHTING (Combat Déloyal)
+
+**Prérequis :** 2 Progressions en **Mêlée (Bagarre)**
+
+Vous maîtrisez parfaitement l'art des coups bas.
+
+Lorsque vous infligez des dégâts avec une attaque de mêlée, vous pouvez choisir d'infliger l'état **Aveuglé** ou **Pris au Dépourvu**.
+
+Si vous obtenez **+3 SL** ou davantage, vous pouvez choisir d'infliger à la place l'état **Étourdi**.
+
+---
+
+## DISARM (Désarmement)
+
+**Prérequis :** 2 Progressions en **Mêlée**
+
+Vous êtes capable de désarmer un adversaire d'un mouvement précis du poignet ou d'un coup parfaitement placé.
+
+Lorsque vous effectuez une attaque de mêlée contre un adversaire de votre taille ou plus petit, vous pouvez choisir de le désarmer au lieu de lui infliger des dégâts.
+
+En cas de réussite :
+
+- l'objet tombe dans une zone adjacente choisie aléatoirement ;
+- si vous obtenez **+2 SL**, vous choisissez la zone où l'objet atterrit ;
+- si vous obtenez **+4 SL**, vous attrapez directement l'objet à condition d'avoir une main libre.
+
+---
+
+## DISTURBING VOICE (Voix Dérangeante)
+
+Votre manière de parler est troublante et, pour certains, franchement inquiétante.
+
+Vous gagnez **+2 SL** aux tests de **Présence (Interrogatoire)** et **Présence (Intimidation)** faisant intervenir votre voix.
+
+En contrepartie, vous subissez une pénalité de **−2 SL** aux tests de **Relation (Fellowship)** contre les personnes perturbées par votre voix, selon l'appréciation du MJ.
+
+---
+
+## DISTRACTING (Déstabilisant)
+
+Quelle que soit votre personnalité, vous savez interrompre, irriter ou provoquer autrui de manière particulièrement efficace.
+
+Une fois par rencontre, vous pouvez interrompre le test d'un autre personnage et lui imposer un **Désavantage**.
+
+En combat, ce talent est utilisé sous forme de **Réaction**.
+
+Si vous acquérez ce talent une seconde fois, choisissez l'un des avantages suivants :
+
+### Centre of Attention (Centre de l'Attention)
+
+Lorsqu'un individu non allié se trouve à portée immédiate, vous pouvez lui imposer un **Désavantage** à tous les tests visant une autre cible que vous.
+
+### Stunning Interjection (Remarque Assommante)
+
+Une fois par rencontre, lorsque vous utilisez **Déstabilisant**, la cible devient **Étourdie (Mineur)** jusqu'à la fin de son prochain tour.
+
+---
+
+## DRILLED (Entraînement Rigoureux)
+
+**Prérequis :** 1 Progression en **Discipline**
+
+Vous avez été entraîné à faire face aux innombrables horreurs de l'univers.
+
+Vous bénéficiez d'un **Avantage** aux tests visant à résister à l'état **Effrayé**.
+
+De plus, vous gagnez **+1 SL** aux tests de **Discipline** pour chaque allié possédant également ce talent dans votre Zone.
+
+Si un autre membre du groupe possède ce talent, vous pouvez tous les deux acheter à nouveau ce talent pour obtenir :
+
+### Kill Team (Escouade Coordonnée)
+
+Lorsque vous êtes dans la même Zone qu'un autre personnage possédant **Entraînement Rigoureux**, vous pouvez choisir d'agir immédiatement après lui dans l'ordre d'initiative et gagnez **+1 SL à tous les tests**.
+
+---
+
+## DUAL WIELDER (Combattant à Deux Armes)
+
+**Prérequis :** Ambidextre, 2 Progressions en **Mêlée (Une Main)**
+
+Vous avez appris à manier deux armes de mêlée simultanément.
+
+Vous ne subissez aucun **Désavantage** lorsque vous attaquez avec deux armes de mêlée à la fois.
+
+---
+
+## DUELLIST (Duelliste)
+
+**Prérequis :** 2 Progressions en **Mêlée (Une Main)**
+
+Vous êtes un excellent escrimeur lorsqu'un combat se réduit à un affrontement singulier.
+
+Toutes les armes de mêlée à une main ne possédant pas le trait **Subtle** sont considérées comme possédant le trait **Defensive** lorsqu'elles sont utilisées par vous.
+
+Ce talent peut être acquis plusieurs fois.
+
+Après la première acquisition, choisissez à chaque fois l'une des options suivantes :
+
+### Duellist Feint (Feinte du Duelliste)
+
+Lorsque vous touchez avec une arme à une main, vous pouvez choisir de ne pas infliger de dégâts.
+
+À la place, la cible subit un **Désavantage** à toutes ses attaques contre vous jusqu'à la fin de votre prochain tour.
+
+### Duellist Guard (Garde du Duelliste)
+
+Lorsque vous effectuez une attaque avec une arme à une main, vous pouvez choisir de réaliser cette attaque avec un **Désavantage** afin d'effectuer simultanément une action **Esquive**.
