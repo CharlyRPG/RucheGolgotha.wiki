@@ -1398,16 +1398,6 @@ Vous pouvez recharger les armes relevant de cette spécialisation en tant qu'**A
 
 ---
 
-## READ LIPS (Lecture Labiale)
-
-**Prérequis :** 1 Progression en **Perception (Vue)** et en **Linguistique**
-
-Vous vous êtes exercé à analyser les mouvements de la parole et à reconnaître les sons produits uniquement par l'observation visuelle.
-
-Même sans entendre une personne parler, vous pouvez comprendre ce qu'elle dit en lisant sur ses lèvres.
-
----
-
 ## REGISTERED TRADER (Marchand Agréé)
 
 **Prérequis :** 2 Progressions en **Logique (Évaluation)** et 2 Progressions en **Rapport (Marchandage)**
