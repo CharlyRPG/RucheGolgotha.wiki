@@ -1153,3 +1153,453 @@ d'une autre personne.
 Après avoir entendu quelqu'un parler durant au moins une heure, vous pouvez reproduire sa voix.
 
 Ce talent ne vous permet pas de parler une langue que vous ne connaissez pas.
+
+---
+
+## OVERSEER (Contremaître)
+
+**Prérequis :**
+
+- 2 Progressions en **Présence (Commandement)**
+
+Vous êtes entraîné à guider les autres vers l'excellence.
+
+En tant qu'**Action**, effectuez un test de :
+
+**Présence (Commandement) Exigeant (+0)**
+
+ciblant un allié.
+
+En cas de réussite, cet allié peut utiliser votre **Bonus de Caractéristique** à la place du sien lors du prochain test qu'il effectue.
+
+---
+
+## PATHOLOGIST (Pathologiste)
+
+**Prérequis :**
+
+- 2 Progressions en **Medicae (Humain)**
+
+Vous bénéficiez d'un **Avantage** lorsque vous pratiquez une autopsie afin de déterminer :
+
+- la cause d'un décès ;
+- les circonstances d'un décès.
+
+Vous obtenez également un **Avantage** à tous les tests visant à identifier :
+
+- des maladies ;
+- des anomalies biologiques ;
+- des déséquilibres physiologiques.
+
+---
+
+## PHLEBOTOMIST (Phlébotomiste)
+
+**Prérequis :**
+
+- 3 Progressions en **Medicae**
+
+Vous maîtrisez les saignées thérapeutiques et l'étude du sang.
+
+Vous pouvez examiner le sang d'un individu afin d'obtenir des informations sur son état de santé.
+
+Lorsque vous réussissez une attaque de mêlée, vous pouvez choisir d'infliger :
+
+**Hémorragie**
+
+à la place de dégâts normaux.
+
+---
+
+## PORTER (Porteur)
+
+**Prérequis :**
+
+- 2 Progressions en **Robustesse (Endurance)**
+
+Vous êtes aussi robuste qu'un grox et capable de transporter des charges considérables.
+
+Votre **Charge Maximale** devient :
+
+```text
+(Bonus de Force × 2) + Bonus d'Endurance
+```
+
+---
+
+## PSYCHIC CASTIGATION (Châtiment Psychique)
+
+**Prérequis :**
+
+- Talent **Psyker**
+
+Quiconque ose forcer les défenses de votre esprit subit le retour de votre propre puissance psychique.
+
+Lorsque vous remportez un test opposé de **Volonté** visant à résister à un pouvoir psychique :
+
+- le psyker subit un nombre de **Blessures**
+- égal à la différence de **SL** obtenue lors du test opposé.
+
+---
+
+## PSYCHIC FLOOD (Déferlement Psychique)
+
+**Prérequis :**
+
+- Talent **Psyker**
+
+Lorsque vous vous ouvrez pleinement à l'Immaterium, vous pouvez canaliser un torrent de puissance Warp afin d'amplifier vos dons.
+
+Lors de la manifestation d'un pouvoir psychique :
+
+- gagnez un nombre de **Charges Warp**
+- égal à votre **Bonus de Volonté**
+
+Si le pouvoir est manifesté avec succès :
+
+- ajoutez **+1 SL**
+- pour chaque Charge Warp obtenue grâce à ce talent.
+
+---
+
+## PSYKER
+
+**Prérequis :**
+
+- Ne pas posséder le talent **Blank (Paria)**
+
+L'Immaterium se trouve juste derrière le voile de la réalité.
+
+Contrairement à la plupart des êtres vivants, vous êtes capable d'en percevoir l'existence et de canaliser ses énergies.
+
+Lorsque vous acquérez ce talent :
+
+- apprenez un **Pouvoir Psychique Mineur** ;
+- choisissez une **Discipline Psychique** ;
+- apprenez immédiatement un pouvoir de cette discipline ;
+- pouvez acheter des progressions en **Maîtrise Psychique** ;
+- pouvez acheter la spécialisation **Psyniscience**.
+
+### Améliorations ultérieures
+
+Vous pouvez dépenser :
+
+- **60 PX** pour acquérir un pouvoir psychique mineur supplémentaire ;
+- **100 PX** pour acquérir un pouvoir de votre discipline.
+
+---
+
+## QUICKDRAW (Dégainé Rapide)
+
+**Prérequis :**
+
+- 2 Progressions en **Tir (Pistolets)**
+- 2 Progressions en **Réflexes**
+
+Vous vous êtes entraîné à toujours tirer le premier.
+
+Au début d'un combat :
+
+- vous pouvez dégainer un pistolet ;
+- puis effectuer immédiatement une attaque.
+
+Cette attaque se produit avant toute autre action, indépendamment de l'initiative.
+
+Si vous êtes **Surpris**, vous devez réussir un test :
+
+**Réflexes Difficile (-20)**
+
+pour bénéficier de cet effet.
+
+> **Note :** Ce talent apparaît une seconde fois dans le document source. Il pourra être supprimé lors de la phase de déduplication.
+
+---
+
+## RAPID RELOAD (Rechargement Rapide)
+
+**Prérequis :**
+
+- 2 Progressions en **Dextérité**
+- 2 Progressions en **Tir**
+
+Vous rechargez certaines armes beaucoup plus rapidement que la normale.
+
+Ce talent peut être acquis plusieurs fois.
+
+À chaque acquisition :
+
+- choisissez une spécialisation de **Tir**.
+
+Vous pouvez alors recharger les armes concernées en tant qu'**Action Libre**.
+
+> **Note :** Doublon présent dans le document source.
+
+---
+
+## READ LIPS (Lecture Labiale)
+
+**Prérequis :**
+
+- 1 Progression en **Perception (Vue)**
+- 1 Progression en **Linguistique**
+
+Vous êtes capable d'analyser les mouvements de la parole avec une précision remarquable.
+
+Même sans entendre une personne parler, vous pouvez comprendre ses paroles en lisant sur ses lèvres.
+
+> **Note :** Doublon présent dans le document source.
+
+---
+
+## REGISTERED TRADER (Marchand Agréé)
+
+**Prérequis :**
+
+- 2 Progressions en **Logique (Évaluation)**
+- 2 Progressions en **Rapport (Marchandage)**
+
+Vous êtes un commerçant reconnu, officiellement ou officieusement.
+
+Vous pouvez être :
+
+- un négociant autorisé ;
+- un membre d'équipage chartiste ;
+- un commerçant du marché noir crédible.
+
+Le bénéfice de base obtenu lors de la vente d'un objet est augmenté de :
+
+- **50 % à 100 %** (arrondi au supérieur)
+
+Entre les missions, les autorités appropriées peuvent vous accorder :
+
+- une licence ;
+- un titre officiel ;
+- une autorisation commerciale.
+
+> **Note :** Doublon présent dans le document source.
+
+---
+
+## SANCTIONED PSYKER (Psyker Sanctionné)
+
+**Prérequis :**
+
+- Talent **Psyker**
+- Création du personnage uniquement
+
+Vous avez survécu au processus de sanction impériale.
+
+Cette épreuve vous rend plus résistant aux dangers du Warp.
+
+### Effets
+
+- Votre **Seuil Warp** est égal au double de votre **Bonus de Volonté**.
+- Vous possédez les preuves officielles de votre statut de Psyker Sanctionné.
+
+> **Note :** Doublon présent dans le document source.
+
+---
+
+## SECRET IDENTITY (Identité Secrète)
+
+Vous entretenez une identité alternative permettant d'apparaître comme membre d'une autre faction impériale.
+
+Choisissez :
+
+- une **Faction** ;
+- un **Devoir** approprié ;
+
+ou tout autre rôle crédible approuvé par le MJ.
+
+Tant que votre couverture est respectée :
+
+- vous bénéficiez de **+1 Influence** auprès de cette faction.
+
+Maintenir cette identité nécessite parfois des tests de :
+
+**Rapport (Tromperie)**
+
+> **Note :** Doublon présent dans le document source.
+
+---
+
+## SHOCK ASSAULT (Assaut Foudroyant)
+
+**Prérequis :**
+
+- Agilité 45
+- 3 Progressions en **Discrétion**
+
+Ceux qui frappent les premiers frappent le plus fort.
+
+Vous pouvez effectuer :
+
+- **deux Actions**
+
+durant votre tour lors d'un **Round de Surprise**.
+
+---
+
+## SKULKER (Filature Discrète)
+
+**Prérequis :**
+
+- 1 Progression en **Navigation**
+- 1 Progression en **Discrétion**
+
+Vous avez un talent particulier pour suivre les gens sans attirer leur attention.
+
+Lorsque vous utilisez :
+
+**Navigation (Pistage)**
+
+pour suivre une cible, vous n'avez généralement pas besoin d'effectuer de tests supplémentaires de **Discrétion** afin de rester caché.
+
+Cet avantage disparaît dès que votre présence devient évidente.
+
+---
+
+## SLIPPERY (Insaisissable)
+
+**Prérequis :**
+
+- 2 Progressions en **Réflexes**
+
+Il est difficile de vous maintenir au contact.
+
+Lorsque vous quittez un engagement au corps à corps :
+
+- toute attaque d'opportunité contre vous subit un **Désavantage**.
+
+### Seconde acquisition
+
+Vous pouvez vous **Désengager** en tant qu'**Action Libre**.
+
+---
+
+## SUPERIOR COMMANDER (Commandant Supérieur)
+
+**Prérequis :**
+
+- 4 Progressions en **Présence (Commandement)**
+
+Vous savez exploiter l'avantage tactique obtenu grâce à la Supériorité.
+
+Utilisez votre **Action** pour donner des ordres.
+
+Choisissez un nombre d'alliés égal à votre valeur actuelle de **Supériorité**.
+
+Chacun de ces alliés peut immédiatement :
+
+- se déplacer ;
+- ou accomplir une Action.
+
+Aucun personnage ne peut bénéficier de cet effet plus d'une fois par round.
+
+---
+
+## SUPPRESSING FIRE (Tir de Suppression)
+
+**Prérequis :**
+
+- 2 Progressions en **Tir**
+
+Lorsque vous utilisez **Rapid Fire**, vous pouvez renoncer aux dégâts afin de clouer vos ennemis sur place.
+
+Votre cible et toute créature située à portée immédiate doivent réussir un test opposé :
+
+- **Discipline (Peur)**
+- contre votre test de **Tir**
+
+En cas de réussite, les cibles obtiennent :
+
+**Entravé**
+
+jusqu'au début de votre prochain tour.
+
+---
+
+## QUICKDRAW (Dégainé Rapide)
+
+**Prérequis :** 2 Progressions en **Tir (Pistolets)** et en **Réflexes**
+
+Vous vous êtes entraîné à toujours tirer le premier.
+
+Au début d'un combat, vous pouvez dégainer et tirer avec un **Pistolet** avant tout autre personnage, quel que soit l'ordre d'initiative.
+
+Si vous êtes **Surpris**, vous devez réussir un test de **Réflexes Difficile (-20)** pour bénéficier de cet effet.
+
+---
+
+## RAPID RELOAD (Rechargement Rapide)
+
+**Prérequis :** 2 Progressions en **Dextérité** et en **Tir**
+
+Vous rechargez certaines armes plus rapidement que la plupart des combattants.
+
+Ce talent peut être acquis plusieurs fois. À chaque acquisition, choisissez une spécialisation de **Tir**.
+
+Vous pouvez recharger les armes relevant de cette spécialisation en tant qu'**Action Libre**.
+
+---
+
+## READ LIPS (Lecture Labiale)
+
+**Prérequis :** 1 Progression en **Perception (Vue)** et en **Linguistique**
+
+Vous vous êtes exercé à analyser les mouvements de la parole et à reconnaître les sons produits uniquement par l'observation visuelle.
+
+Même sans entendre une personne parler, vous pouvez comprendre ce qu'elle dit en lisant sur ses lèvres.
+
+---
+
+## REGISTERED TRADER (Marchand Agréé)
+
+**Prérequis :** 2 Progressions en **Logique (Évaluation)** et 2 Progressions en **Rapport (Marchandage)**
+
+Vous êtes soit un membre autorisé de l'équipage d'un capitaine chartiste de la Marine Marchande, soit un commerçant du marché noir opérant hors de ses règles, ou tout simplement suffisamment crédible pour vous faire passer pour l'un d'eux.
+
+Le bénéfice de base obtenu lors de la vente d'un objet est augmenté de **50 % à 100 %** (arrondi au supérieur).
+
+Entre deux missions, des représentants de l'**Administratum** ou des autorités locales peuvent vous permettre d'obtenir un titre ou une licence vous autorisant à commercer de cette manière.
+
+---
+
+## SANCTIONED PSYKER (Psyker Sanctionné)
+
+**Prérequis :** Talent **Psyker**. Ne peut être acquis qu'à la création du personnage.
+
+Parmi les innombrables psykers identifiés chaque jour dans l'Imperium, vous avez été jugé suffisamment prometteur pour devenir autre chose qu'un sacrifice destiné au Trône d'Or.
+
+Vous avez été testé, tourmenté et soumis à des épreuves et rituels dont le souvenir vous glace encore le sang.
+
+Cette expérience a marqué votre esprit et votre corps, mais elle vous a également rendu plus résistant aux dangers du Warp et plus maître de votre pouvoir.
+
+- Votre **Seuil Warp** est égal au double de votre **Bonus de Volonté**.
+- Vous possédez également les marques, documents ou tatouages attestant officiellement de votre statut de psyker sanctionné.
+
+---
+
+## SECRET IDENTITY (Identité Secrète)
+
+Vous entretenez une identité alternative qui vous permet d'apparaître comme membre d'une autre faction.
+
+Avec l'accord du MJ, choisissez une **Faction** et un **Devoir** correspondant, ou tout autre rôle crédible au sein de l'Imperium.
+
+Tant que vous êtes convenablement vêtu et que vous adoptez le comportement approprié, vous bénéficiez de **+1 Influence** auprès de cette faction.
+
+Maintenir cette couverture nécessite des tests de **Rapport (Tromperie)** lorsque vous interagissez avec certains membres de cette faction.
+
+---
+
+## SHOCK ASSAULT (Assaut Foudroyant)
+
+**Prérequis :** Agilité 45, 3 Progressions en **Discrétion**
+
+Ceux qui frappent les premiers frappent le plus fort.
+
+Vous pouvez effectuer **deux Actions** durant votre tour lors d'un **Round de Surprise**.
+``
+
+---
+
