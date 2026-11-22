@@ -651,3 +651,183 @@ Lorsque vous touchez avec une arme à une main, vous pouvez choisir de ne pas in
 ### Duellist Guard (Garde du Duelliste)
 
 Lorsque vous effectuez une attaque avec une arme à une main, vous pouvez choisir de réaliser cette attaque avec un **Désavantage** afin d'effectuer simultanément une action **Esquive**.
+
+---
+
+## EIDETIC MEMORY (Mémoire Eidétique)
+
+Vous pouvez vous souvenir de ce que vous avez vu avec une précision exceptionnelle.
+
+Une fois qu'une image a été aperçue, même brièvement, vous pouvez la rappeler avec une exactitude presque parfaite pendant bien plus longtemps que la plupart des individus.
+
+Vous n'avez pas besoin d'effectuer de tests pour vous souvenir des détails visuels d'une image observée.
+
+---
+
+## EVER VIGILANT (Toujours Vigilant)
+
+**Prérequis :** 2 Progressions en **Perception**
+
+Vos sens sont constamment à l'affût des ennemis de l'Empereur, au point que vous dormez pratiquement avec un œil ouvert.
+
+Vous gagnez **+1 SL** aux tests visant à détecter des ennemis cachés et ne subissez aucune pénalité liée aux états **Inconscient** ou **Aveuglé** lorsque vous dormez.
+
+---
+
+## EXPLOIT VULNERABILITY (Exploiter une Faiblesse)
+
+**Prérequis :** 2 Progressions en **Intuition (Personnes)**
+
+Vous êtes impitoyable lorsqu'il s'agit d'exploiter les informations recueillies sur vos adversaires.
+
+Si vous prenez le temps d'utiliser l'action **Know Thy Foe** avant un combat, vous pouvez choisir la **localisation touchée** de votre première attaque réussie pendant ce combat.
+
+---
+
+## EXTENDED PROPRIOCEPTION (Proprioception Étendue)
+
+**Prérequis :** 3 Progressions en **Pilotage (Spécialisation)**
+
+Votre perception de la position et des mouvements de votre corps s'étend au véhicule que vous pilotez.
+
+Pour les véhicules de votre spécialisation, vous connaissez en permanence leur taille et leur position par rapport à leur environnement.
+
+Vous savez instinctivement si le véhicule peut passer dans un espace donné et pouvez ressentir toute anomalie affectant celui-ci, comme un auspex défectueux ou un générateur de bouclier endommagé.
+
+De plus :
+
+- Vous ne subissez aucun **Désavantage** dû à l'état **Aveuglé** lors des tests de Pilotage de votre spécialisation.
+- Vous comptez comme **deux membres d'équipage** lorsqu'un véhicule nécessite plusieurs opérateurs.
+
+---
+
+## FAITHFUL (IMPERIAL CULT) (Fidèle - Culte Impérial)
+
+**Prérequis :**
+
+- être membre de l'**Adeptus Ministorum**, ou
+- posséder +2 d'Influence auprès du Ministorum, ou
+- posséder 2 Progressions en **Connaissance (Théologie)**.
+
+Vous êtes un véritable croyant du Culte Impérial, un fidèle dévot du Dieu-Empereur.
+
+Votre foi est une lumière dans les ténèbres du 41e Millénaire.
+
+Utilisée à bon escient, elle sert Sa volonté divine. Utilisée à mauvais escient, elle attire Son jugement.
+
+Une fois par session, vous pouvez ajouter votre **Bonus de Volonté** en **SL** à un test en lien direct avec votre foi.
+
+Par exemple :
+
+- Lors de l'interrogatoire d'un hérétique suspect, invoquez le jugement du Dieu-Empereur pour ajouter votre Bonus de Volonté en SL à un test de **Présence (Intimidation)**.
+- Lorsque vous abattez un xenos ou un hérétique particulièrement abject, vous pouvez proclamer une bénédiction de la colère impériale et gagner un nombre de SL égal à votre Bonus de Volonté sur votre prochaine attaque.
+- Si vous essayez de vous souvenir d'un texte sacré ou de retrouver des informations religieuses, vous pouvez adresser une prière à l'Empereur afin d'ajouter votre Bonus de Volonté en SL à votre test de **Connaissance (Théologie)**.
+
+---
+
+## FIELD MEDICAE (Médecine de Terrain)
+
+**Prérequis :** 2 Progressions en **Medicae**
+
+Lors d'une crise, il n'y a généralement pas le temps de prodiguer des soins complets.
+
+Vous savez néanmoins poser rapidement des traitements d'urgence et maintenir les blessés en vie sous la pression du combat.
+
+Lorsque vous effectuez un test de **Medicae** afin de soigner un personnage, la difficulté ne peut jamais être supérieure à **Exigeante (+0)**.
+
+---
+
+## FLAGELLANT (Flagellant)
+
+Votre dévotion à votre foi est telle que vous avez transcendé de nombreuses limites de votre chair.
+
+Vous acceptez la douleur comme une offrande à l'Empereur et considérez parfois la souffrance comme une forme de culte plus pure encore que les hymnes ou les prières.
+
+Vous bénéficiez d'un **Avantage** à tout test visant à résister à la douleur ou à un interrogatoire.
+
+De plus, chaque fois que vous subissez une **Blessure Critique**, vous pouvez effectuer un test de **Connaissance (Théologie) Exigeant (+0)**.
+
+En cas de réussite, vous ignorez les effets de cette Blessure Critique pendant un nombre de rounds égal à votre **Bonus de Volonté**.
+
+Durant cette période, votre foi soutient votre chair meurtrie et vous permet de continuer à combattre là où d'autres se seraient effondrés.
+
+Une fois la durée écoulée, vous subissez normalement tous les effets de la Blessure Critique.
+
+---
+
+## FLANKING FIRE (Tir de Flanquement)
+
+**Prérequis :** 2 Progressions en **Tir**
+
+Les attaques de vos alliés ouvrent des brèches dans la défense ennemie et vous permettent de placer vos tirs avec davantage de précision.
+
+Lorsque vous effectuez une attaque à distance contre un ennemi se trouvant dans la même Zone que l'un de vos alliés révélés, votre attaque peut ignorer partiellement son couvert.
+
+Si la cible bénéficie d'un couvert, celui-ci voit son **bonus d'Armure réduit de 2** contre cette attaque.
+
+---
+
+## FLESH IS WEAK (La Chair est Faible)
+
+**Prérequis :** 2 Progressions en **Technologie (Augmétiques)**
+
+Le **Culte de l'Omnimessie** enseigne que la chair est imparfaite face à la perfection de la machine, et vous avez pleinement intégré cet enseignement.
+
+Le nombre d'**Augmétiques** que vous pouvez recevoir est égal au **double de votre Bonus d'Endurance**.
+
+---
+
+## FORBIDDEN KNOWLEDGE (Savoir Interdit)
+
+**Prérequis :** Création du personnage ou autorisation du MJ (voir Connaissances Interdites).
+
+Par accident, par des recherches prohibées ou sur ordre de votre Patron, vous avez obtenu l'accès à des informations qui ne devraient pas être connues.
+
+Chaque fois que vous prenez ce talent, choisissez l'une des spécialisations suivantes :
+
+- **Linguistics (Forbidden)** → Linguistique (Interdite)
+- **Lore (Forbidden)** → Connaissance (Interdite)
+- **Medicae (Forbidden)** → Medicae (Interdite)
+
+Vous pouvez ensuite acheter des Progressions dans cette spécialisation et effectuer les tests associés.
+
+---
+
+## FORGER (Faussaire)
+
+**Prérequis :** 2 Progressions en **Linguistique** et **Connaissance**
+
+Vous êtes capable de créer de faux documents permettant d'exercer de l'Influence auprès d'une faction précise.
+
+La faction concernée détermine le type de test à effectuer pour réaliser le faux document.
+
+La création d'un faux nécessite une journée complète de travail.
+
+Exemples :
+
+- **Adeptus Administratum** : Connaissance (Adeptus Terra)
+- **Adeptus Ministorum** : Connaissance (Théologie)
+- **Inquisition** : Linguistique (Chiffres)
+- **Dynastie de Rogue Trader** : Linguistique (Haut Gothique)
+
+La difficulté du test détermine l'Influence obtenue :
+
+- **Difficile (-10)** : +1 Influence
+- **Ardu (-20)** : +2 Influence
+- **Très Ardu (-30)** : +3 Influence
+
+Conservez le nombre de SL obtenus lors de la création du document.
+
+Toute personne examinant le document effectue ensuite un test opposé de **Logique (Évaluation)** face au nombre de SL obtenu lors du test de contrefaçon.
+
+---
+
+## FULL-AUTO FANATIC (Fanatique de la Rafale)
+
+**Prérequis :** 3 Progressions en **Tir**
+
+Vous êtes terrifiant lorsque vous maniez une arme à cadence de tir élevée.
+
+Si votre arme possède le trait **Rapid Fire**, vous pouvez choisir de dépenser le double de la quantité normale de munitions nécessaire.
+
+Si vous le faites, le trait **Spread** de l'arme affecte alors toutes les créatures situées à **Portée Courte** de la cible plutôt qu'à **Portée Immédiate**.
