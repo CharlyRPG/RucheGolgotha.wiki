@@ -154,3 +154,319 @@ Les humains ordinaires trouvent votre présence troublante et peuvent souffrir d
 - Les tests visant à **Manifester un pouvoir psychique** qui ciblent votre Zone ou une cible proche de vous subissent un **Désavantage**.
 - Les démons considèrent votre Zone comme un **Danger Mineur**.
 - Les individus liés à un esprit-ruche psychique doivent réussir un test de **Discipline Exigeant (+0)** ou devenir **Étourdi (Mineur)**.
+
+---
+
+## BONE BREAKER (Briseur d’Os)
+
+**Prérequis :**
+
+- 2 Progressions en **Medicae (Spécialisation)**
+
+Votre formation médicale vous permet d’identifier les faiblesses anatomiques et de les exploiter.
+
+En utilisant une **Action**, vous pouvez fracturer l’os d’une cible **Entravée** sur laquelle vous possédez la spécialisation **Medicae** appropriée.
+
+Choisissez une localisation touchée :
+
+- si elle ne possède pas déjà l’état **Os Brisé (Mineur)**, elle le reçoit ;
+- si elle possède déjà **Os Brisé (Mineur)**, elle reçoit à la place **Os Brisé (Majeur)**.
+
+---
+
+## BRIBER (Corrompre)
+
+**Prérequis :**
+
+- 2 Progressions en **Intuition (Personnes)**
+
+Vous possédez un instinct naturel pour déterminer qui peut être acheté et comment le manipuler grâce à une « donation » appropriée de Solars.
+
+Vous bénéficiez d’un **Avantage** à tous les tests d’**Intuition (Personnes)** visant à déterminer si une personne accepterait un pot-de-vin.
+
+De plus, vous réduisez le coût de tout pot-de-vin de **10 % par progression** que vous possédez en **Rapport (Marchandage)**.
+
+---
+
+## BULWARK (Rempart)
+
+**Prérequis :**
+
+- 3 Progressions en **Réflexes**
+
+Vous êtes expert dans l’utilisation du bouclier pour détourner les dangers provenant de plusieurs sources.
+
+Lorsque vous utilisez un bouclier et entreprenez l’action **Défendre**, vous pouvez choisir :
+
+- de défendre un allié supplémentaire situé à portée immédiate ;
+- ou de défendre simultanément un allié à portée immédiate et la Zone que vous occupez.
+
+---
+
+## BURGLAR (Cambrioleur)
+
+**Prérequis :**
+
+- 1 Progression en **Athlétisme**
+- 1 Progression en **Discrétion**
+
+L’effraction vous vient naturellement.
+
+Vous bénéficiez d’un **Avantage** à tous les tests liés à l’intrusion dans un lieu, notamment :
+
+- escalader l’extérieur d’un bâtiment ;
+- briser discrètement une fenêtre ;
+- ouvrir une porte verrouillée ;
+- ouvrir un coffre verrouillé.
+
+---
+
+## CHIRURGEON (Chirurgien)
+
+**Prérequis :**
+
+- 2 Progressions en **Medicae**
+
+Vous pouvez utiliser une **Trousse de Chirurgien** pour pratiquer des opérations.
+
+Vous pouvez :
+
+- effectuer des amputations ;
+- traiter des Blessures Critiques dépassant les capacités habituelles d’un praticien ordinaire.
+
+De plus, vous bénéficiez d’un **Avantage** lorsque vous traitez des Blessures Critiques en combat.
+
+---
+
+## CLOSE QUARTERS DISCIPLINE (Discipline à Bout Portant)
+
+**Prérequis :**
+
+- 2 Progressions en **Discipline**
+- 2 Progressions en **Tir**
+
+D’innombrables heures d’entraînement vous ont appris à conserver votre sang-froid lorsque l’ennemi est à quelques centimètres seulement.
+
+Un ennemi situé à portée immédiate ne vous inflige aucun **Désavantage** sur vos attaques à distance.
+
+---
+
+## COMBAT MASTER (Maître du Combat)
+
+**Prérequis :**
+
+- 2 Progressions en **Mêlée**
+
+Vos années d’expérience du combat vous permettent de tenir plusieurs adversaires en respect.
+
+Pour déterminer quelle faction est en surnombre lors d’un combat, vous comptez comme **deux personnes**.
+
+---
+
+## CONDEMN THE WITCH (Condamner le Sorcier)
+
+**Prérequis :**
+
+- Volonté 40
+- Talent **Psyker**
+
+Refuser à un psyker l’accès au Warp ne vous suffit plus.
+
+Vous tordez sa puissance et la retournez contre lui, brûlant son esprit et le punissant pour ses transgressions sorcières.
+
+Lorsque vous utilisez avec succès l’action **Deny the Witch** afin d’empêcher un psyker de manifester un pouvoir, ce psyker subit un nombre de **Blessures** égal à la **Valeur Warp** du pouvoir qu’il tentait de manifester.
+
+---
+
+## CONTORTIONIST (Contorsionniste)
+
+Vous pouvez plier et tordre votre corps afin d’échapper à des liens ou vous faufiler dans des espaces extrêmement étroits.
+
+Vous êtes capable de passer dans des ouvertures inhabituellement petites, comme les canalisations étroites d’un manufactorum.
+
+De plus, vous bénéficiez d’un **Avantage** :
+
+- aux tests visant à résister à l’état **Entravé** ;
+- aux tests visant à mettre fin à l’état **Entravé** ;
+- aux tentatives d’agrippement.
+
+---
+
+## COUNTER ATTACK (Contre-Attaque)
+
+**Prérequis :**
+
+- 3 Progressions en **Mêlée**
+
+Conformément à l’adage selon lequel « la meilleure défense est l’attaque », vous répondez aux assauts ennemis par des contre-attaques fulgurantes.
+
+Si vous êtes la cible d’une attaque de mêlée et remportez le test opposé de **Mêlée**, vous pouvez choisir d’infliger des dégâts à votre adversaire comme si vous aviez porté l’attaque.
+
+Ce talent peut être acquis plusieurs fois.
+
+Vous pouvez effectuer une **Contre-Attaque** par round pour chaque acquisition de ce talent.
+
+---
+
+## COUP DE GRÂCE
+
+**Prérequis :**
+
+- 3 Progressions en **Réflexes**
+
+Vous savez porter un coup final dévastateur lorsque vous dominez une situation.
+
+Si vous disposez de **2 points de Supériorité ou plus**, vous pouvez jouer **deux tours consécutifs**, en sacrifiant votre prochain tour.
+
+---
+
+## DATA DELVER (Archiviste des Données)
+
+**Prérequis :**
+
+- 2 Progressions en **Logique (Investigation)**
+
+Vous êtes naturellement en phase avec le flux des données et des informations enregistrées, capable de naviguer sans effort au sein des archives byzantines de l’Imperium.
+
+Vous bénéficiez d’un **Avantage** à tous les tests visant à :
+
+- rechercher des informations ;
+- récupérer des informations ;
+- consulter des archives physiques ou numériques.
+
+De plus, vous lisez les textes en **deux fois moins de temps** que la normale.
+
+### Seconde acquisition
+
+Si vous acquérez ce talent une seconde fois, vous bénéficiez également d’un **Avantage** à tout test visant à déterminer :
+
+- où une information a été créée ;
+- quand elle a été créée ;
+- comment elle a été créée ;
+- par qui elle a été créée.
+
+---
+
+## DEADEYE (Œil de Lynx)
+
+**Prérequis :**
+
+- 1 Progression en **Tir**
+
+Lorsque vous prenez le temps de soigneusement ajuster votre tir, votre entraînement porte ses fruits.
+
+Lorsque vous utilisez l’action **Viser** puis effectuez une attaque à distance, vous gagnez **+1 SL**.
+
+### Seconde acquisition
+
+Vous bénéficiez en outre d’un **Avantage** aux tests permettant de **Cibler une Localisation** après avoir utilisé l’action **Viser**.
+
+---
+
+## DEALMAKER (Négociateur)
+
+**Prérequis :**
+
+- 1 Progression en **Intuition (Personnes)**
+- 1 Progression en **Rapport (Marchandage)**
+
+Vous êtes un commerçant avisé et savez conclure une affaire.
+
+Lors d’une négociation, vous pouvez effectuer un test d’**Intuition (Personnes)**.
+
+En cas de réussite, choisissez l’un des effets suivants :
+
+- apprendre ce que la cible accepterait comme pot-de-vin ;
+- réduire de **10 %** le prix d’un achat effectué auprès de cette cible ;
+- augmenter de **10 %** le prix d’un objet vendu à cette cible.
+
+Toutes les personnes ne sont pas corruptibles.
+
+---
+
+## DEMOLITION SPECIALIST (Spécialiste des Explosifs)
+
+**Prérequis :**
+
+- 2 Progressions en **Tir (Ordnance)**
+
+ou
+
+- 2 Progressions en **Dextérité (Désamorçage)**
+
+Les explosifs sont votre spécialité et vous avez appris à les manipuler sans vous faire sauter avec.
+
+Au cours d’une heure de travail, vous pouvez effectuer un test de **Technologie (Ingénierie) Exigeant (+0)** afin de retirer le trait **Instable** d’un explosif.
+
+La difficulté exacte est déterminée par le MJ.
+
+De plus, lorsque vous préparez des explosifs à retardement, vous pouvez augmenter leurs dégâts d’un montant égal à votre **Bonus d’Intelligence**.
+
+### Seconde acquisition
+
+Chaque fois que vous effectuez une attaque avec une arme possédant le trait **Blast**, vous pouvez orienter l’explosion afin d’épargner un personnage qui aurait normalement été affecté.
+
+---
+
+## DEVOTED SERVANT (Serviteur Dévoué)
+
+Vous êtes particulièrement talentueux dans une forme de travail honnête et utile.
+
+Choisissez l’une des options du **Tableau du Serviteur Dévoué**.
+
+Vous bénéficiez d’un **Avantage** aux tests liés à votre domaine d’expertise.
+
+### Agronomist (Agronome)
+
+Expert de :
+
+- l’agriculture ;
+- la pêche ;
+- l’élevage de grox ;
+- la production alimentaire.
+
+**Tests concernés :**
+
+- production alimentaire ;
+- traçabilité des denrées ;
+- identification de l’origine d’un aliment.
+
+### Custodian (Intendant)
+
+Expert de :
+
+- l’entretien ;
+- le nettoyage ;
+- l’assainissement.
+
+**Tests concernés :**
+
+- nettoyage ;
+- entretien des lieux ;
+- analyse d’une scène nettoyée pour faire disparaître des preuves.
+
+### Entertainer (Artiste)
+
+Artiste entraîné dans une discipline de spectacle.
+
+**Tests concernés :**
+
+- divertissement ;
+- représentation publique ;
+- reconnaissance du style ou de la formation d’un autre artiste.
+
+### Hunter (Chasseur)
+
+Choisissez un environnement :
+
+- Forêt
+- Terres Désolées
+- Souterrains
+
+**Tests concernés :**
+
+- piégeage ;
+- identification des animaux ;
+- recherche de nourriture.
+
+Dans l’environnement choisi, vous pouvez nourrir un nombre de personnes égal à votre **Bonus de Perception**.
