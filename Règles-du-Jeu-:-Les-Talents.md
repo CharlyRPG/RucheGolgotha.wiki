@@ -1218,78 +1218,6 @@ Même sans entendre une personne parler, vous pouvez comprendre ses paroles en l
 
 ---
 
-## REGISTERED TRADER (Marchand Agréé)
-
-**Prérequis :**
-
-- 2 Progressions en **Logique (Évaluation)**
-- 2 Progressions en **Rapport (Marchandage)**
-
-Vous êtes un commerçant reconnu, officiellement ou officieusement.
-
-Vous pouvez être :
-
-- un négociant autorisé ;
-- un membre d'équipage chartiste ;
-- un commerçant du marché noir crédible.
-
-Le bénéfice de base obtenu lors de la vente d'un objet est augmenté de :
-
-- **50 % à 100 %** (arrondi au supérieur)
-
-Entre les missions, les autorités appropriées peuvent vous accorder :
-
-- une licence ;
-- un titre officiel ;
-- une autorisation commerciale.
-
-> **Note :** Doublon présent dans le document source.
-
----
-
-## SANCTIONED PSYKER (Psyker Sanctionné)
-
-**Prérequis :**
-
-- Talent **Psyker**
-- Création du personnage uniquement
-
-Vous avez survécu au processus de sanction impériale.
-
-Cette épreuve vous rend plus résistant aux dangers du Warp.
-
-### Effets
-
-- Votre **Seuil Warp** est égal au double de votre **Bonus de Volonté**.
-- Vous possédez les preuves officielles de votre statut de Psyker Sanctionné.
-
-> **Note :** Doublon présent dans le document source.
-
----
-
-## SECRET IDENTITY (Identité Secrète)
-
-Vous entretenez une identité alternative permettant d'apparaître comme membre d'une autre faction impériale.
-
-Choisissez :
-
-- une **Faction** ;
-- un **Devoir** approprié ;
-
-ou tout autre rôle crédible approuvé par le MJ.
-
-Tant que votre couverture est respectée :
-
-- vous bénéficiez de **+1 Influence** auprès de cette faction.
-
-Maintenir cette identité nécessite parfois des tests de :
-
-**Rapport (Tromperie)**
-
-> **Note :** Doublon présent dans le document source.
-
----
-
 ## SHOCK ASSAULT (Assaut Foudroyant)
 
 **Prérequis :**
@@ -1383,18 +1311,6 @@ En cas de réussite, les cibles obtiennent :
 **Entravé**
 
 jusqu'au début de votre prochain tour.
-
----
-
-## RAPID RELOAD (Rechargement Rapide)
-
-**Prérequis :** 2 Progressions en **Dextérité** et en **Tir**
-
-Vous rechargez certaines armes plus rapidement que la plupart des combattants.
-
-Ce talent peut être acquis plusieurs fois. À chaque acquisition, choisissez une spécialisation de **Tir**.
-
-Vous pouvez recharger les armes relevant de cette spécialisation en tant qu'**Action Libre**.
 
 ---
 
