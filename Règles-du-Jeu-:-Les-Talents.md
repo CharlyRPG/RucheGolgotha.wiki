@@ -831,3 +831,325 @@ Vous êtes terrifiant lorsque vous maniez une arme à cadence de tir élevée.
 Si votre arme possède le trait **Rapid Fire**, vous pouvez choisir de dépenser le double de la quantité normale de munitions nécessaire.
 
 Si vous le faites, le trait **Spread** de l'arme affecte alors toutes les créatures situées à **Portée Courte** de la cible plutôt qu'à **Portée Immédiate**.
+
+---
+
+## FATED (Marqué par le Destin)
+
+**Prérequis :**
+
+- Création du personnage uniquement.
+
+Vous êtes extraordinairement chanceux, bénéficiez de la grâce de l'Empereur ou avez peut-être été choisi par des puissances plus obscures pour accomplir un destin exceptionnel.
+
+Quelle qu'en soit la raison, vous gagnez :
+
+- **+1 Point de Destin**
+
+---
+
+## QUICKDRAW (Dégainé Rapide)
+
+**Prérequis :**
+
+- 2 Progressions en **Tir (Pistolets)**
+- 2 Progressions en **Réflexes**
+
+Vous vous êtes entraîné à toujours tirer le premier.
+
+Au début d'un combat, vous pouvez :
+
+1. Dégainer un pistolet.
+2. Effectuer immédiatement une attaque.
+
+Cette attaque est réalisée avant tout autre personnage, quel que soit l'ordre d'initiative.
+
+Si vous êtes **Surpris**, vous devez réussir un test de :
+
+**Réflexes Difficile (-20)**
+
+afin de bénéficier de cet effet.
+
+---
+
+## RAPID RELOAD (Rechargement Rapide)
+
+**Prérequis :**
+
+- 2 Progressions en **Dextérité**
+- 2 Progressions en **Tir**
+
+Vous rechargez certaines armes beaucoup plus rapidement que la plupart des combattants.
+
+Ce talent peut être acquis plusieurs fois.
+
+À chaque acquisition :
+
+- choisissez une spécialisation de **Tir**.
+
+Les armes de cette spécialisation peuvent être rechargées en tant qu'**Action Libre**.
+
+---
+
+## READ LIPS (Lecture Labiale)
+
+**Prérequis :**
+
+- 1 Progression en **Perception (Vue)**
+- 1 Progression en **Linguistique**
+
+Vous vous êtes exercé à analyser les mouvements de la parole et à reconnaître les sons produits uniquement par l'observation visuelle.
+
+Même sans entendre une personne parler, vous pouvez comprendre ce qu'elle dit en lisant sur ses lèvres.
+
+---
+
+## REGISTERED TRADER (Marchand Agréé)
+
+**Prérequis :**
+
+- 2 Progressions en **Logique (Évaluation)**
+- 2 Progressions en **Rapport (Marchandage)**
+
+Vous êtes soit :
+
+- un membre autorisé de l'équipage d'un capitaine chartiste ;
+- un commerçant du marché noir ;
+- ou simplement quelqu'un capable de se faire passer pour l'un d'eux.
+
+Le bénéfice de base obtenu lors de la vente d'un objet est augmenté de :
+
+- **50 % à 100 %** (arrondi au supérieur).
+
+Entre deux missions, les autorités locales ou l'Administratum peuvent vous permettre d'obtenir :
+
+- une licence commerciale ;
+- un titre officiel de négociant.
+
+---
+
+## SANCTIONED PSYKER (Psyker Sanctionné)
+
+**Prérequis :**
+
+- Talent **Psyker**
+- Création du personnage uniquement
+
+Parmi les innombrables psykers découverts chaque jour dans l'Imperium, vous avez été jugé suffisamment prometteur pour devenir autre chose qu'un sacrifice destiné au Trône d'Or.
+
+Vous avez subi :
+
+- des tests ;
+- des épreuves ;
+- des rituels ;
+- des tourments psychiques.
+
+Cette expérience vous a appris à maîtriser davantage votre pouvoir.
+
+### Bénéfices
+
+- Votre **Seuil Warp** est égal au double de votre **Bonus de Volonté**.
+- Vous possédez les marques, documents ou tatouages attestant officiellement de votre statut de psyker sanctionné.
+
+---
+
+## SECRET IDENTITY (Identité Secrète)
+
+Vous entretenez une identité alternative vous permettant d'apparaître comme membre d'une autre faction.
+
+Avec l'accord du MJ :
+
+1. choisissez une **Faction** ;
+2. choisissez un **Devoir** compatible ;
+
+ou tout autre rôle crédible au sein de l'Imperium.
+
+Tant que :
+
+- vous êtes habillé correctement ;
+- vous adoptez l'attitude appropriée ;
+
+vous bénéficiez de :
+
+- **+1 Influence** auprès de cette faction.
+
+Maintenir cette couverture nécessite toutefois des tests de :
+
+**Rapport (Tromperie)**
+
+dans les situations délicates.
+
+---
+
+## FRENZY (Frénésie)
+
+Vous pouvez sombrer dans une rage de combat incontrôlable.
+
+En tant qu'**Action Libre**, effectuez un test de :
+
+**Volonté Exigeant (+0)**
+
+afin d'entrer en Frénésie.
+
+### Effets de la Frénésie
+
+- Votre **Bonus de Force** augmente de **+1**.
+- Vous êtes immunisé à l'état **Effrayé**.
+
+À chacun de vos tours, vous devez tenter d'engager l'ennemi visible le plus proche au corps à corps.
+
+La Frénésie prend fin lorsque :
+
+- tous les ennemis visibles sont vaincus ;
+- vous devenez **Étourdi** ;
+- vous devenez **Inconscient**.
+
+### Frenzied Control (Contrôle de la Frénésie)
+
+Vous pouvez utiliser une **Action** afin d'effectuer un test :
+
+**Discipline (Sang-froid) Difficile (-10)**
+
+pour mettre fin à votre Frénésie.
+
+### Frenzied Fearlessness (Intrépidité Frénétique)
+
+Chaque fois que vous devriez devenir **Effrayé**, vous pouvez entrer immédiatement en **Frénésie** à la place.
+
+### Frenzied Momentum (Élan Frénétique)
+
+Une fois par tour, lorsque vous tuez un ennemi alors que vous êtes en Frénésie :
+
+- vous pouvez immédiatement vous déplacer ;
+- ou effectuer une Action supplémentaire.
+
+---
+
+## GALLOWS HUMOUR (Humour de Potence)
+
+**Prérequis :**
+
+- 2 Progressions en **Rapport (Charme)**
+
+Vous trouvez de l'humour même dans les situations les plus désespérées et savez remonter le moral de vos compagnons.
+
+En tant qu'**Action**, effectuez un test de :
+
+**Rapport (Charme)**
+
+### Effets possibles
+
+#### Fatigué ou Effrayé
+
+Un test **Exigeant (+0)** met fin à l'état.
+
+#### Étourdi
+
+Un test **Exigeant (+0)** met fin à l'état.
+
+#### Mourant
+
+Un test **Exigeant (+0)** :
+
+- empêche la mort du personnage à la fin du round ;
+- le maintient en vie pendant **1 + SL rounds** supplémentaires.
+
+---
+
+## GOTHIC GIBBERISH (Galimatias Gothique)
+
+**Prérequis :**
+
+- 1 Progression en **Linguistique**
+
+Le Galimatias Gothique consiste à parler rapidement et continuellement afin de submerger une personne sous un flot incohérent d'informations.
+
+Effectuez un test opposé :
+
+- **Rapport (Charme)** contre
+- **Discipline (Sang-froid)**
+
+### Conditions
+
+- vous devez partager au moins une langue ;
+- aucun participant ne doit être engagé dans un combat.
+
+### Effet
+
+En cas de réussite, la cible devient **Étourdie** tant que vous poursuivez votre discours.
+
+Elle reste généralement incapable de faire autre chose que tenter de comprendre ce que vous racontez.
+
+À la fin de chacun de ses tours, elle peut tenter un nouveau test opposé pour s'en libérer.
+
+---
+
+## GUARDIAN (Gardien)
+
+**Prérequis :**
+
+- 3 Progressions en **Réflexes**
+
+Au début d'un combat, en tant qu'**Action Libre** :
+
+- choisissez un allié à **Portée Moyenne**.
+
+Vous êtes considéré comme utilisant l'action **Défendre** à son profit pendant toute la rencontre.
+
+Lorsque cet allié est attaqué et se trouve toujours à portée :
+
+- vous pouvez immédiatement vous déplacer afin de le protéger.
+
+Si ce déplacement vous fait quitter un engagement :
+
+- les ennemis concernés subissent un **Désavantage** à leurs attaques de mêlée contre vous.
+
+---
+
+## GUNSLINGER (Pistolero)
+
+**Prérequis :**
+
+- **Ambidextre**
+- 2 Progressions en **Tir (Pistolets)**
+
+Vous avez appris à manier simultanément deux armes à distance.
+
+Vous ne subissez aucun **Désavantage** lorsque vous attaquez avec deux pistolets à la fois.
+
+---
+
+## MENTAL FORTRESS (Forteresse Mentale)
+
+**Prérequis :**
+
+- 2 Progressions en **Discipline (Psychique)**
+
+Un esprit ouvert est semblable à une forteresse dont les portes sont grandes ouvertes.
+
+Le vôtre est barricadé.
+
+Chaque fois qu'un pouvoir psychique vous inflige des dégâts, réduisez ces dégâts d'un montant égal à votre :
+
+**Bonus de Volonté**
+
+---
+
+## MIMIC (Mimétisme Vocal)
+
+**Prérequis :**
+
+- 2 Progressions en **Perception (Ouïe)**
+- 2 Progressions en **Rapport (Tromperie)**
+
+Grâce à un talent naturel, un entraînement spécialisé ou des modifications physiologiques, vous êtes capable d'imiter avec une remarquable précision :
+
+- la voix ;
+- l'accent ;
+- les habitudes de langage ;
+
+d'une autre personne.
+
+Après avoir entendu quelqu'un parler durant au moins une heure, vous pouvez reproduire sa voix.
+
+Ce talent ne vous permet pas de parler une langue que vous ne connaissez pas.
