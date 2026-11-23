@@ -718,6 +718,13 @@ Répartissez **3 avancées** parmi :
 - **Armes à une main**
 - **Armes à deux mains**
 
+### Équipement
+
+- Couteau
+- Arme Lourde Mélée (Great Weapon) - Arme Commune
+- Laspistol ou Lance Flamme (pistolet)
+- Vétements des cuir lourds (Heavy Leathers)
+
 ---
 
 # 4. Détails
